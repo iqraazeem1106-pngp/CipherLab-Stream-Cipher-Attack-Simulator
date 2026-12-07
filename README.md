@@ -49,7 +49,7 @@ CipherLab/
 
 Step 1: Clone the repository
 
-git clone https://github.com/YOUR-USERNAME/CipherLab-Stream-Cipher-Attack-Simulator.git
+git clone https://github.com/iqraazeem1106-pngp/CipherLab-Stream-Cipher-Attack-Simulator.git
 
 Step 2: Open the project directory
 
